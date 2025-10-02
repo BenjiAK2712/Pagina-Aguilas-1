@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(21, 68, 129);
+}
+
+h1{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 212, 22);
+
+}
+
+P{
+    font-size: 35px;
+    color: aliceblue;
+}
+
+.FOOTER1{
+    color: aliceblue;
+    text-align: center ;
+}
+
+.parrafo1{
+        text-align: center;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-size: 40
+    fepx;
+      border-radius: 25px;
+}
+
+img{
+    margin: 5px;
+    border-radius: 15px;
+}
+

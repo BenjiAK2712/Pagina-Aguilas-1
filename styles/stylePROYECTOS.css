@@ -1,0 +1,44 @@
+body{
+    background-color: rgb(21, 68, 129);
+}
+
+img{
+    
+    gap: 15px;
+    border-radius: 15px;
+   
+   
+}
+
+img:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+    
+}
+.Contenedor-principal{
+    padding: 20px;
+    margin: 20px;
+}
+.caja1{
+    display: flex;
+    flex: 3;
+    margin: 200px;
+    padding: 10px;
+    align-items: center;
+   justify-content: center;
+    height: 10vh;
+}
+article{
+    padding: 20px;
+   
+}
+.caja2{
+    display: flex;
+    flex: 3;
+    margin: 200px;
+    padding: 10px;
+    align-items: center;
+   justify-content: center;
+    height: 10vh;
+
+}

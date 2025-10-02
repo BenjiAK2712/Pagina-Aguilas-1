@@ -1,0 +1,57 @@
+body{
+background-color: rgb(13, 97, 175);
+}
+main{
+    display: flex;
+    padding: 20px;
+    background-color: rgb(12, 66, 128);
+}
+
+section{
+    flex: 2;
+    margin-right: 15px;
+
+}
+
+article{
+    background: rgb(255, 214, 32);
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #585656;
+
+}
+
+aside{
+    flex: 0.6;
+    background: #ffffff;
+    padding: 10px;
+    border: 4px;
+
+}
+
+footer{
+    background: #114b85;
+    color: rgb(252, 239, 239);
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+
+}
+p{
+    font-size: 15px;
+    color: #ffffff;
+    font-size: 25px;
+}
+div{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-content: center;
+
+}
+h2{
+    color: rgb(255, 255, 255);
+}
+h1{
+    color: #ffffff;
+}

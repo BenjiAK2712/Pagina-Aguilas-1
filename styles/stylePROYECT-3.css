@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(14, 73, 141);
+}
+
+p{
+    color: aliceblue;
+    background-color: rgb(255, 216, 45);
+    font-size: 35px;
+}
+
+.parrafo2{
+      text-align: center;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-radius: 35px;
+    font-size: 20px;
+}
+
+
+h1{
+    text-align: center;
+    color: aliceblue;
+}
+
+.parrafo3{
+    color: aliceblue;
+    background-color: rgb(255, 233, 37);
+    text-align: center;
+}
+h3{
+    color: rgb(255, 255, 255);
+    text-align: center;
+}

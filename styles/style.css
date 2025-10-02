@@ -1,0 +1,91 @@
+body{
+    background-color: rgb(23, 58, 134);
+    margin: 0px;
+}
+
+.titulo1{
+    background-color: rgb(44, 71, 194);
+    text-align: center;
+    margin: 0px;
+    border-style: 21px;
+    font-size: 100px;
+
+}
+.P1{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+      border-radius: 25px;
+}
+
+.imgBienvenida{
+    width: 300px;
+    height: auto;
+     border-radius: 25px;
+
+    
+}
+.imgBienvenida:hover{
+    border-radius: 30px;
+    width: 350px;
+    height: auto;
+    transform: scale(1.05);
+    transition: 0.7s ease;
+  
+}
+    
+.P2{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border-radius: 25px;
+    font-size: 20px;
+}
+
+nav{
+    background: #f8d822;
+    color: white;
+    padding: 0px;
+    text-align: center;
+    margin: 0px;
+
+}
+nav a{
+    color: rgb(255, 255, 255);
+     margin: 20px;
+     font-size: 30px;
+}
+
+.nv1{
+       transform: scale(1.06);
+    transition: 0.6s ease;
+}
+
+div{
+   display: flex ;
+    margin: 0;
+    gap: 10px;
+    justify-content: center;
+    align-content: center;
+}
+
+article{
+    padding: 25px;
+    text-align: center;
+    border: 5px;
+    border-radius: 25px;
+}
+
+article h2{
+    margin-top: 10px;
+    font-size: 24px;
+    color: rgb(7, 8, 78);
+    transition: 0.3s ease-in-out;
+}
+footer{
+    background-color: rgb(250, 220, 49);
+    margin: 60px;
+    text-align: center;
+    border-radius: 15px;
+}
